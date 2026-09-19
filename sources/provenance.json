@@ -1,0 +1,67 @@
+{
+  "date": "2026-09-19",
+  "scope": "Local originals are private and unchanged. Hashes identify the consulted versions; public scripts are curated derivatives.",
+  "sources": [
+    {
+      "id": "digits-early",
+      "source_label": "Digits 初版学习脚本",
+      "sha256": "669508b47d3510e18d6dbc7bd2368fc49618050c98b67dca6f1b9a013ac5a8b5",
+      "public_target": "experiments/digits/run.py",
+      "transformation": "保留数据流与固定参数；纠正旧注释中的类别方向和未定义绘图变量。"
+    },
+    {
+      "id": "digits-practice",
+      "source_label": "Digits 实战学习脚本",
+      "sha256": "eeb218f3968b9f936a907b9f680b50d69dae8c94892f7823551e9092a1f2f707",
+      "public_target": "experiments/digits/run.py",
+      "transformation": "沿用 3→8 掩码与逐样本查看；新增命令行、汇总导出和一致性检查。"
+    },
+    {
+      "id": "house-prices",
+      "source_label": "House Prices 数据入门脚本",
+      "sha256": "e6ab49f42462296bc0fd38cb729e73f0e899d260e39878e6cc3edd488ee0f4aa",
+      "public_target": "experiments/house-prices/audit.py",
+      "transformation": "保留 target/ID 分离和类型初查；本次补充全列缺失汇总、哈希和输出入口，未训练模型。"
+    },
+    {
+      "id": "credit-risk",
+      "source_label": "CreditRisk Lab / 01_data_audit.ipynb",
+      "sha256": "ae451a82aeaa58f6602a6cf7d37e29a961eb43b26152f5e94e7c6656076e25ef",
+      "public_target": "experiments/credit-risk/audit.py",
+      "transformation": "将已有审计逻辑整理为汇总复算入口；未整本执行原 Notebook，未进入清洗或训练。"
+    },
+    {
+      "id": "notes-week1",
+      "source_label": "第一周数字识别笔记",
+      "sha256": "00972dec7eecd8d837fd1ec80edaf380f2cd166acd02e5ec0fe827083f278560",
+      "public_target": "notes/",
+      "transformation": "仅提炼数据流、shape 与学习纠错；不公开私人笔记全文。"
+    },
+    {
+      "id": "notes-week2",
+      "source_label": "第二周机器学习总结",
+      "sha256": "762471facbdb0f250b6b079394806a6e128a5d5328c9617ddfd0985c224d5078",
+      "public_target": "notes/",
+      "transformation": "仅提炼指标、误分类和复述停点；不沿用历史笔记中的过期进度。"
+    },
+    {
+      "id": "notes-lr",
+      "source_label": "第二周逻辑回归笔记",
+      "sha256": "ced8b6b21dd3b58be91909ef00d3d5ca0cf1d85a9f1415d604a1f9e9f8641a7d",
+      "public_target": "notes/svm-and-logistic-regression.md",
+      "transformation": "结合 9 月 19 日最新复述记录提炼待补环节，不将讨论过的内容记作全部掌握。"
+    }
+  ],
+  "conversation_evidence": [
+    {
+      "date": "2026-09-18",
+      "topic": "CreditRisk Data Audit: utilization tail",
+      "published": "learning state only; no raw conversation"
+    },
+    {
+      "date": "2026-09-19",
+      "topic": "SVM and logistic-regression closed-book review",
+      "published": "learning state and corrections only; no raw conversation"
+    }
+  ]
+}

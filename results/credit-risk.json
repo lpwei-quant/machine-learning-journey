@@ -1,0 +1,83 @@
+{
+  "status": "PASS",
+  "stage": "Data Audit; no cleaning, imputation, feature selection or training",
+  "input_sha256": "1bd46da486a5708c58c7b01a034fae2a13b327f6f7b62ea7ba4fe3b5824b24ac",
+  "raw_shape": [
+    150000,
+    12
+  ],
+  "shape_after_id_removal": [
+    150000,
+    11
+  ],
+  "row_number_unique": true,
+  "row_number_matches_sequence": true,
+  "target_positive_count": 10026,
+  "target_positive_rate": 0.06684,
+  "missing": {
+    "MonthlyIncome": {
+      "count": 29731,
+      "rate": 0.19820666666666667
+    },
+    "NumberOfDependents": {
+      "count": 3924,
+      "rate": 0.02616
+    }
+  },
+  "age_zero_count": 1,
+  "late_90_days_special_counts": {
+    "96": 5,
+    "98": 264
+  },
+  "income_groups": {
+    "missing": {
+      "count": 29731,
+      "target_rate": 0.05613669234132723,
+      "debt_ratio_median": 1159.0,
+      "debt_ratio_mean": 1673.3965557835256
+    },
+    "observed": {
+      "count": 120269,
+      "target_rate": 0.06948590243537403,
+      "debt_ratio_median": 0.296022604,
+      "debt_ratio_mean": 26.598777445397225
+    }
+  },
+  "observed_minus_missing_target_pp": 1.3349210094046797,
+  "utilization": {
+    "max": 50708.0,
+    "thresholds": {
+      "1": {
+        "count": 3321,
+        "rate": 0.02214
+      },
+      "10": {
+        "count": 241,
+        "rate": 0.0016066666666666666
+      },
+      "100": {
+        "count": 223,
+        "rate": 0.0014866666666666667
+      },
+      "1000": {
+        "count": 172,
+        "rate": 0.0011466666666666667
+      },
+      "2000": {
+        "count": 121,
+        "rate": 0.0008066666666666667
+      }
+    },
+    "quantiles": {
+      "0.95": 0.9999999,
+      "0.99": 1.0929557681400022,
+      "0.999": 1571.0059999999357
+    }
+  },
+  "data_modified": false,
+  "model_trained": false,
+  "runtime": {
+    "python": "3.12.14",
+    "pandas": "3.0.6"
+  }
+}

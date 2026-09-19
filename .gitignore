@@ -1,0 +1,10 @@
+.venv/
+.local/
+.data/
+.cache/
+__pycache__/
+*.pyc
+.env
+*.csv
+!results/digits-confusion-matrix.csv
+*.ipynb
