@@ -1,6 +1,10 @@
-# 魏来平 · 机器学习学习笔记
+# 信用数据审计与分类误差分析
 
-从手写数字分类出发，系统练习数据表示、评价指标、错误分析与模型原理，并把这些方法用到信用风险数据审计中。最近整理：**2026-09-19**。
+**删掉 2.21% 的记录，会同时删掉 12.34% 的正例。** 在 15 万条信用记录上，我检查了一条看似合理的清洗规则，发现额度使用率大于 1 的记录中，有 1,237 条带有两年内严重逾期标签。直接剔除整组会改变后续建模样本的构成。
+
+[分组依据与结果](experiments/credit-risk/README.md) · [聚合计数](results/utilization-bands.json) · [复核脚本](check_results.py) · [分类错例](experiments/digits/README.md)
+
+在项目根目录运行 `python check_results.py`，用标准库核对信用数据分组和数字分类混淆矩阵。运行 `python -m unittest -v test_results` 检查分组边界及异常输入。公开版只含汇总数据，已有原始训练集可加 `--data "本地文件夹/cs-training.csv"` 逐行复算。
 
 ## 内容
 
@@ -19,7 +23,7 @@
 
 ![数字分类混淆矩阵](assets/digits-confusion-matrix.png)
 
-重点不止于准确率，而是追问错在哪一类、是哪几个样本，并提出可检验的解释。
+28 个误判中有 12 个来自数字 3。该类召回率为 79/91（86.81%），低于整体准确率。可以对照 [3 被认成 8 的五个样本](assets/digits-errors-3-to-8.png) 和 [完整混淆矩阵](results/digits-confusion-matrix.csv) 查看具体笔画。
 
 ## 信用风险数据审计
 
